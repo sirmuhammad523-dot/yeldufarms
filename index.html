@@ -7,8 +7,198 @@
 
 <title>Yeldu Farms</title>
 
-<link rel="stylesheet" href="css/style.css">
+<style>
 
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5fff2;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#14532d;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h2{
+    color:#fff;
+    font-size:30px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    align-items:center;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#8be26d;
+}
+
+.btn{
+    background:#39b54a;
+    padding:10px 20px;
+    border-radius:30px;
+}
+
+.btn:hover{
+    background:#2b8f39;
+    color:white;
+}
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    background:linear-gradient(to right,#14532d,#2d7d46);
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    color:white;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    color:#f0f0f0;
+    font-size:20px;
+    margin-bottom:35px;
+    line-height:1.8;
+}
+
+.shop-btn{
+    display:inline-block;
+    background:#7ed957;
+    color:#14532d;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.shop-btn:hover{
+    transform:translateY(-5px);
+    background:white;
+}
+
+.hero-image{
+    width:45%;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
+/* Features */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+    padding:70px 8%;
+}
+
+.box{
+    background:white;
+    border-radius:15px;
+    padding:35px;
+    text-align:center;
+    transition:.4s;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.box:hover{
+    transform:translateY(-10px);
+}
+
+.box h3{
+    color:#14532d;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.box p{
+    color:#666;
+}
+
+
+
+footer{
+    background:#14532d;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text{
+    width:100%;
+}
+
+.hero-image{
+    width:100%;
+    margin-top:40px;
+}
+
+.hero-text h1{
+    font-size:42px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:20px;
+}
+<style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
