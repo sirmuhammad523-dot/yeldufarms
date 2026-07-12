@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Products | Yeldu Farms</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+body{
+    background:#f5fff2;
+}
+
+.products-header{
+    text-align:center;
+    padding:50px 20px;
+    background:#14532d;
+    color:white;
+}
+
+.products-header h1{
+    font-size:45px;
+}
+
+.search-box{
+    text-align:center;
+    margin:30px;
+}
+
+.search-box input{
+    width:60%;
+    max-width:500px;
+    padding:15px;
+    border-radius:30px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    padding:50px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h2{
+    color:#14532d;
+    margin-bottom:10px;
+}
+
+.price{
+    color:#2e8b57;
+    font-size:22px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.rating{
+    color:orange;
+    margin-bottom:15px;
+}
+
+.buttons{
+    display:flex;
+    gap:10px;
+}
+
+.buy-btn,
+.cart-btn{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.buy-btn{
+    background:#2e8b57;
+    color:white;
+}
+
+.cart-btn{
+    background:#7ed957;
+}
+
+.buy-btn:hover{
+    background:#14532d;
+}
+
+.cart-btn:hover{
+    background:#5ac53d;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="products-header">
+
+<h1>Our Farm Products</h1>
+
+<p>Fresh • Healthy • Organic</p>
+
+</section>
+
+<div class="search-box">
+
+<input type="text" placeholder="Search products...">
+
+</div>
+
+<section class="product-grid">
+
+<div class="card">
+<img src="images/tomatoes.jpg" alt="Tomatoes">
+
+<div class="card-content">
+
+<h2>Fresh Tomatoes</h2>
+
+<p>Freshly harvested organic tomatoes.</p>
+
+<div class="price">₦2,500</div>
+
+<div class="rating">★★★★★</div>
+
+<div class="buttons">
+
+<button class="cart-btn">🛒 Add to Cart</button>
+
+<button class="buy-btn">Buy Now</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/maize.jpg" alt="Maize">
+
+<div class="card-content">
+
+<h2>Yellow Maize</h2>
+
+<p>High-quality maize from our farm.</p>
+
+<div class="price">₦6,000</div>
+
+<div class="rating">★★★★★</div>
+
+<div class="buttons">
+
+<button class="cart-btn">🛒 Add to Cart</button>
+
+<button class="buy-btn">Buy Now</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/vegetables.jpg" alt="Vegetables">
+
+<div class="card-content">
+
+<h2>Fresh Vegetables</h2>
+
+<p>Nutritious green vegetables.</p>
+
+<div class="price">₦1,800</div>
+
+<div class="rating">★★★★★</div>
+
+<div class="buttons">
+
+<button class="cart-btn">🛒 Add to Cart</button>
+
+<button class="buy-btn">Buy Now</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/eggs.jpg" alt="Eggs">
+
+<div class="card-content">
+
+<h2>Farm Eggs</h2>
+
+<p>Healthy eggs from free-range chickens.</p>
+
+<div class="price">₦4,200</div>
+
+<div class="rating">★★★★★</div>
+
+<div class="buttons">
+
+<button class="cart-btn">🛒 Add to Cart</button>
+
+<button class="buy-btn">Buy Now</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
